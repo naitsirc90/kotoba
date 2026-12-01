@@ -34,7 +34,7 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--previous-gz",help="Optional frozen old JMdict_e.gz for exact entry comparisons")
     parser.add_argument("--current-gz",help="Optional official JMdict_e.gz for offline inspections")
-    parser.add_argument("--public-vocabulary",default="assets/data/vocabulary.json")
+    parser.add_argument("--public-vocabulary",default="assets/data",help="Current compressed corpus directory, or explicit historical JSON file")
     parser.add_argument("--fail-on-upstream-change",action="store_true")
     args=parser.parse_args()
     new_bytes=pathlib.Path(args.current_gz).read_bytes() if args.current_gz else fetch()
@@ -58,7 +58,14 @@ def main():
            "requires_canonical_mapping_review":True}
     p=pathlib.Path(args.public_vocabulary)
     if p.exists():
-        vocab=json.loads(p.read_text(encoding="utf-8"))
+        if p.is_dir():
+            parts=[p/("vocabulary-v320.gz.part%02d" % i) for i in range(1,9)]
+            vocab=json.loads(gzip.decompress(b"".join(x.read_bytes() for x in parts)))
+            report["distributed_reference_xml_sha256"]=vocab["meta"]["releaseCandidateSourceXMLSHA256"]
+            report["upstream_xml_sha256"]=digest(gzip.decompress(new_bytes))
+            report["upstream_xml_differs_from_distributed_reference"]=report["upstream_xml_sha256"]!=report["distributed_reference_xml_sha256"]
+        else:
+            vocab=json.loads(p.read_text(encoding="utf-8"))
         entries=vocab.get("entries",[])
         src=collections.Counter()
         matches=set()

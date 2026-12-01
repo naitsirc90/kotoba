@@ -7,11 +7,13 @@
 Kotoba è una **Progressive Web App (PWA)**: può essere utilizzata dal browser e aggiunta alla schermata Home di smartphone e tablet. Dopo il primo caricamento completo, i contenuti dell'app possono essere utilizzati anche offline.
 
 
-## Aggiornamento 3.1.18 — JMdict V3
+## Aggiornamento 3.1.20 — JMdict 1 dicembre 2026
 
-La PWA 3.1.18 usa lo stesso corpus verificato della versione Android 3.1.18: 24.538 accezioni, 18 corrispondenze editoriali con JMdict e 5 accezioni storiche conservate senza indice sorgente attuale. La pubblicazione non modifica gli identificativi, le traduzioni, i livelli di studio, le esclusioni M3 né il formato dei progressi.
+La PWA contiene la proiezione verificata della candidata 3.1.20: 24.538 identificativi, 21.010 coppie di esempi e 24.437 accezioni attive. Otto ID sono segnaposto senza contenuto lessicale; restano esclusi dal dizionario e dallo studio. I progressi e il formato del backup rimangono compatibili.
 
-Per ridurre il trasferimento iniziale, il dizionario è conservato in otto parti compresse `assets/data/vocabulary-v318.gz.part01`–`part08`. `bootstrap.js` le ricompone e decomprime localmente tramite `DecompressionStream`; il service worker le conserva insieme ai file dell'app per l'utilizzo offline. La prima apertura richiede connessione e un browser moderno. La precedente copia lessicale non è più usata dalla PWA 3.1.18 ed è temporaneamente mantenuta per compatibilità durante la transizione.
+Le otto parti `assets/data/vocabulary-v320.gz.part01`–`part08` sono il solo corpus distribuito dal sito corrente. La cache offline comprende tutte le 51 risorse, incluse licenze e attribuzioni. Il primo caricamento richiede Internet; attendere il completamento prima di usare la PWA offline. Le vecchie copie lessicali sono rimosse dalla versione corrente, non dalla cronologia Git.
+
+La versione su GitHub Pages è una release di test per il canale esistente, non una certificazione linguistica indipendente o autorizzazione alla pubblicazione sugli store. Fonte JMdict: 01/12/2026, XML SHA-256 `8e1c2077467b19554cfeb6def63a7bebfca0e81fe831a13706c24fe062f03d20`. I controlli CI confrontano i file con la candidata collaudata e verificano l'effettiva distribuzione.
 
 ## Funzionalità
 

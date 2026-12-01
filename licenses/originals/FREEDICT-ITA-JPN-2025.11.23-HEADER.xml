@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="freedict-dictionary.css"?>
+<?oxygen RNGSchema="freedict-P5.rng" type="xml"?>
+<!DOCTYPE TEI SYSTEM "freedict-P5.dtd">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:wikdict="http://www.wikdict.com/ns/1.0">
+  <teiHeader xml:lang="en">
+    <fileDesc>
+      <titleStmt>
+        <title>italiano-日本語 (にほんご) FreeDict+WikDict dictionary</title>
+        <respStmt>
+          <resp>Maintainer</resp>
+          <name xml:id="karlb">Karl Bartel</name>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>2025.11.23</edition>
+      </editionStmt>
+      <extent>20066 headwords</extent>
+      <publicationStmt>
+        <publisher>Karl Bartel</publisher>
+        <availability status="free">
+          <p>Licensed under the <ref target="https://creativecommons.org/licenses/by-sa/3.0/legalcode">Creative Commons Attribution-ShareAlike 3.0 Unported</ref> license</p>
+        </availability>
+        <date>2025-11-23</date>
+      </publicationStmt>
+      <notesStmt>
+        <note type="status">big enough to be useful</note>
+      </notesStmt>
+      <sourceDesc>
+        <p>Automatic creation of this bilingual dictionary by <ref target="http://www.wikdict.com/">WikDict</ref>.</p>
+        <p>Base data from <ref target="https://www.wiktionary.org/">Wiktionary.org</ref> via <ref target="http://kaiko.getalp.org/about-dbnary/">DBnary</ref>.</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>
+          This dictionary comes to you through nice people
+          making it available for free and for good. It is part of
+          the FreeDict project, http://www.freedict.org/. This
+          project aims to make available many translating
+          dictionaries for free. Your contributions are welcome!
+        </p>
+      </projectDesc>
+      <tagsDecl>
+        <namespace name="http://www.tei-c.org/ns/1.0" xml:base="../shared/">
+          <tagUsage gi="pos">
+            <list n="values" type="bulleted">
+              <item ana="FreeDict_ontology.xml#f_pos_adj">adj</item>
+              <item ana="FreeDict_ontology.xml#f_pos_adv">adv</item>
+              <item ana="FreeDict_ontology.xml#f_pos_noun">n</item>
+              <item ana="FreeDict_ontology.xml#f_pos_noun">pn</item>
+              <item ana="FreeDict_ontology.xml#f_pos_verb">v</item>
+            </list>
+          </tagUsage>
+          <tagUsage gi="gen">
+            <list>
+              <item ana="FreeDict_ontology.xml#f_gen_fem">fem</item>
+              <item ana="FreeDict_ontology.xml#f_gen_masc">masc</item>
+              <item ana="FreeDict_ontology.xml#f_gen_neut">neut</item>
+            </list>
+          </tagUsage>
+        </namespace>
+      </tagsDecl>
+    </encodingDesc>
+    <revisionDesc>
+      <change when="2018-09-12" who="#karlb">
+        Change numbering scheme from YYYY-MM-DD to YYYY.MM.DD
+      </change>
+      <change when="2018-05-15" who="#karlb">
+        Add links to sourceDesc
+      </change>
+      <change when="2017-12-15" who="#karlb">
+        Add changelog
+      </change>
+      <change when="2017-11-22" who="#karlb">
+        Use ref tag to encode license URL
+      </change>
+    </revisionDesc>
+    
+  </teiHeader>
