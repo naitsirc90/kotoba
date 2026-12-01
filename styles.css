@@ -601,3 +601,5 @@ body.kotoba-exercise-viewport.kotoba-keyboard-active .answer-input {
 .jisho-close { border:1px solid var(--line); border-radius:10px; min-height:39px; background:white; color:var(--primary); font-weight:800; padding:6px 10px; cursor:pointer; }
 @media (max-width:365px) { .bottom-nav .nav-item { font-size:9px; } .jisho-entry-header { flex-wrap:wrap; } }
 @media (min-width:980px) { body.kotoba-web .bottom-nav .nav-item { font-size:14px; } }
+
+.kotoba-release-notice { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
