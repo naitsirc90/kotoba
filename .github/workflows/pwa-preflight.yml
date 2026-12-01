@@ -55,7 +55,8 @@ jobs:
   retire-superseded-branches-20261201:
     # One-time cleanup, explicitly authorized by the repository owner.
     # No force-push, no history rewrite, no deletion of active or unique repair branches.
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push' && github.event.head_commit.message == 'release: synchronize verified Kotoba 3.1.20 PWA and retire superseded branches'
+    if: >-
+      github.ref == 'refs/heads/main' && github.event_name == 'push' && github.event.head_commit.message == 'Validate Kotoba 3.1.20 deployment and retire superseded branches'
     needs: [public-pages]
     runs-on: ubuntu-latest
     permissions:
